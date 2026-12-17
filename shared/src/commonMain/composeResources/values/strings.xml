@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">ВГТУ Инфо</string>
+    <string name="favorites_header">Избранное</string>
+    <string name="search_label">Поиск по новостям</string>
+    <string name="news_empty">Новостей пока нет</string>
+    <string name="details_title">Новость</string>
+    <string name="catalog_title">Справочник</string>
+    <string name="catalog_query_label">Поиск подразделения</string>
+    <string name="search_action">Найти</string>
+    <string name="network_error_message">Не удалось загрузить справочник. Проверьте подключение к сети.</string>
+    <string name="retry_action">Попробовать ещё раз</string>
+    <string name="catalog_empty_message">Ничего не найдено</string>
+    <string name="add_favorite_action">В избранное</string>
+    <string name="remove_favorite_action">Убрать из избранного</string>
+    <string name="menu_action">Меню</string>
+    <string name="catalog_action">Справочник</string>
+    <string name="settings_title">Настройки</string>
+    <string name="back_action">Назад</string>
+    <string name="settings_theme_title">Тема оформления</string>
+    <string name="settings_theme_system">Системная</string>
+    <string name="settings_theme_light">Светлая</string>
+    <string name="settings_theme_dark">Тёмная</string>
+    <string name="settings_theme_set">Установить</string>
+    <string name="close_action">Закрыть</string>
+    <string name="settings_sort_title">Поле сортировки</string>
+    <string name="settings_sort_date">По дате</string>
+    <string name="settings_sort_title_opt">По заголовку</string>
+    <string name="settings_sort_category">По категории</string>
+    <string name="settings_show_dates">Показывать даты</string>
+    <string name="platform_label">Платформа: %1$s</string>
+</resources>

@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">VSTU Info</string>
+    <string name="favorites_header">Favorites</string>
+    <string name="search_label">Search news</string>
+    <string name="news_empty">No news yet</string>
+    <string name="details_title">News</string>
+    <string name="catalog_title">Directory</string>
+    <string name="catalog_query_label">Search department</string>
+    <string name="search_action">Search</string>
+    <string name="network_error_message">Failed to load directory. Check your network connection.</string>
+    <string name="retry_action">Retry</string>
+    <string name="catalog_empty_message">Nothing found</string>
+    <string name="add_favorite_action">Add to favorites</string>
+    <string name="remove_favorite_action">Remove from favorites</string>
+    <string name="menu_action">Menu</string>
+    <string name="catalog_action">Directory</string>
+    <string name="settings_title">Settings</string>
+    <string name="back_action">Back</string>
+    <string name="settings_theme_title">Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_set">Set</string>
+    <string name="close_action">Close</string>
+    <string name="settings_sort_title">Sort field</string>
+    <string name="settings_sort_date">By date</string>
+    <string name="settings_sort_title_opt">By title</string>
+    <string name="settings_sort_category">By category</string>
+    <string name="settings_show_dates">Show dates</string>
+    <string name="platform_label">Platform: %1$s</string>
+</resources>
